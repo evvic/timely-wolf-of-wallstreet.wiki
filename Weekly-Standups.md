@@ -40,7 +40,8 @@
 * Working on logo...
 
 ### Ferdous Status
-* write status here
+* Update tab icon
+* Update webpage text
 
 ***
 
