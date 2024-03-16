@@ -8,7 +8,16 @@
 ## Status
 
 ### Eric Status
-* here
+* write status here
+
+### Jaakko Status
+* write status here
+
+### Alex Status
+* write status here
+
+### Ferdous Status
+* write status here
 
 ***
 
