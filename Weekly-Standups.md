@@ -19,7 +19,7 @@
 ## Attendance
 | Eric | Jaakko | Alex | Ferdous |
 | ---- | ------ | ---- | ------- |
-|  ✅  |   ❌  |  ❌  |   ❌  |
+|  ✅  |   ✅  |  ✅  |   ✅  |
 
 ## Status
 
