@@ -1,0 +1,1 @@
+Weekend weekly standup meetings with the main team
