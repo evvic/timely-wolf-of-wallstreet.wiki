@@ -5,6 +5,7 @@
   * Able to query database for price history
   * Manually load price data into database
 * Frontend
+  * Format charts in Svelte with [AlphaVantage](https://www.alphavantage.co/documentation/) integration
   * Banner of capitol trades
     * i.e. relevant news (not charts) shown at the top
       * At least of Nancy Pelosi
