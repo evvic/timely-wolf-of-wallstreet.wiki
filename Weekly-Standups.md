@@ -24,13 +24,20 @@
 ## Status
 
 ### Eric Status
-* write status here
+* GitHub Actions to build and deploy app to webserver
+* Working on AppWrite BaaS
+  * 1 Serverless function working
 
 ### Jaakko Status
-* write status here
+* Create basic ass frontend
+* Implement finnhub api
+* Working on integrating [AlphaVantage](https://www.alphavantage.co/documentation/)
 
 ### Alex Status
-* write status here
+* Brainstorming ideas:
+  * Canva, YouTube Shorts
+    * Less brain-dead, more professional looking
+* Working on logo...
 
 ### Ferdous Status
 * write status here
