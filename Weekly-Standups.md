@@ -1,3 +1,50 @@
+# 03/23/2024
+
+## Goals
+* BaaS improve security of accessing backend
+* Chart improvements (style and function) 
+* Marketing
+  * **Criticial**: being prepared to shoot video
+  * Video thought process:
+    * Appeal to zombies wanting to hustle
+    * People trying to "escape the matrix" and work hard to be rich
+    * Video style should look "home-made" (we're not some big company pandering to poor people)
+    * "You and the boys decide to escape the matrix"
+    * "You and the boys finally start that project you're talking about"
+  * Logo brainstorm
+    * Logo is less important 
+* Figure out how to record meetings
+
+
+## Attendance
+| Eric | Jaakko | Alex | Ferdous |
+| ---- | ------ | ---- | ------- |
+|  ✅  | ✅✅ |  ✅  |   ✅  |
+
+## Status
+
+### Eric Status
+* Working on AppWrite BaaS
+  * 4 Serverless functions working
+  * Merged PR for BasS
+  * Documentation for API
+
+### Jaakko Status
+* Querying our database for charts
+* Charts library integrated with database API
+* Worked with Ferdous for charts component
+
+### Alex Status
+* Canva mind map 
+  * researched other apps
+
+### Ferdous Status
+* Didn't do shit
+* but he do the <Ferdous> component
+  * helped Jaakko plug in the data
+
+---
+
 # 03/16/2024
 
 ## Goals
@@ -45,49 +92,4 @@
 * Update webpage text
 
 ***
-
-# 03/23/2024
-
-## Goals
-* BaaS improve security of accessing backend
-* Chart improvements (style and function) 
-* Marketing
-  * **Criticial**: being prepared to shoot video
-  * Video thought process:
-    * Appeal to zombies wanting to hustle
-    * People trying to "escape the matrix" and work hard to be rich
-    * Video style should look "home-made" (we're not some big company pandering to poor people)
-    * "You and the boys decide to escape the matrix"
-    * "You and the boys finally start that project you're talking about"
-  * Logo brainstorm
-    * Logo is less important 
-* Figure out how to record meetings
-
-
-## Attendance
-| Eric | Jaakko | Alex | Ferdous |
-| ---- | ------ | ---- | ------- |
-|  ✅  | ✅✅ |  ✅  |   ✅  |
-
-## Status
-
-### Eric Status
-* Working on AppWrite BaaS
-  * 4 Serverless functions working
-  * Merged PR for BasS
-  * Documentation for API
-
-### Jaakko Status
-* Querying our database for charts
-* Charts library integrated with database API
-* Worked with Ferdous for charts component
-
-### Alex Status
-* Canva mind map 
-  * researched other apps
-
-### Ferdous Status
-* Didn't do shit
-* but he do the <Ferdous> component
-  * helped Jaakko plug in the data
 
