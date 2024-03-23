@@ -46,4 +46,36 @@
 
 ***
 
-# 03/16/2024
+# 03/23/2024
+
+## Goals
+* BaaS improve security of accessing backend
+* Chart improvements (style and function) 
+
+## Attendance
+| Eric | Jaakko | Alex | Ferdous |
+| ---- | ------ | ---- | ------- |
+|  ✅  | ✅✅ |  ✅  |   ✅  |
+
+## Status
+
+### Eric Status
+* Working on AppWrite BaaS
+  * 4 Serverless functions working
+  * Merged PR for BasS
+  * Documentation for API
+
+### Jaakko Status
+* Querying our database for charts
+* Charts library integrated with database API
+* Worked with Ferdous for charts component
+
+### Alex Status
+* Canva mind map 
+  * researched other apps
+
+### Ferdous Status
+* Didn't do shit
+* but he do the <Ferdous> component
+  * helped Jaakko plug in the data
+
