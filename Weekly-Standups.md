@@ -1,3 +1,40 @@
+# 03/30/2024
+
+## Goals
+* BaaS improve security of accessing backend
+* BaaS have daily trigger include 6 stocks total
+* Chart improvements (style and function) 
+* Marketing
+  * 2 short form videos produced from **this standup**
+* Figure out how to record meetings
+
+
+## Attendance
+| Eric | Jaakko | Alex | Ferdous |
+| ---- | ------ | ---- | ------- |
+|  ✅  | ✅✅ |  ✅  |   ✅  |
+
+## Status
+
+### Eric Status
+* Adding more stocks to the database
+
+### Jaakko Status
+* Querying our database for charts
+* Charts library integrated with database API
+* Worked with Ferdous for charts component
+
+### Alex Status
+* Canva mind map 
+  * researched other apps
+
+### Ferdous Status
+* Didn't do shit
+* but he do the <Ferdous> component
+  * helped Jaakko plug in the data
+
+---
+
 # 03/23/2024
 
 ## Goals
