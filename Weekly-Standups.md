@@ -5,41 +5,42 @@
 
 ***
 
-
 # 03/30/2024
 
 ## Goals
+* Contribute to Jankalites story with work in progress content (1/week)
 * BaaS improve security of accessing backend
 * BaaS have daily trigger include 6 stocks total
 * Chart improvements (style and function) 
 * Marketing
   * 2 short form videos produced from **this standup**
-* Figure out how to record meetings
 
 
 ## Attendance
 | Eric | Jaakko | Alex | Ferdous |
 | ---- | ------ | ---- | ------- |
-|  ✅  | ✅✅ |  ✅  |   ✅  |
+|  ✅  |  ✅   |  ✅⭐  |   ✅  |
 
 ## Status
 
 ### Eric Status
-* Adding more stocks to the database
+* Adding more stocks to the database (QQQ) 
+  * TSLA, NVDA, AAPL, MSFT, PANW
+* Security is important but not something to prioritize 
 
 ### Jaakko Status
-* Querying our database for charts
-* Charts library integrated with database API
-* Worked with Ferdous for charts component
+* Added working working Ferdous chart component with our data from Appwrite database
+* PR for Docker branch 
+  * Published image to Docker Hub
 
 ### Alex Status
-* Canva mind map 
-  * researched other apps
+* Created first short-form reel
+* Will learn capcut
+* All post on story
 
 ### Ferdous Status
-* Didn't do shit
-* but he do the <Ferdous> component
-  * helped Jaakko plug in the data
+* Styling chart (work in progress)
+* Merged the title PR (must now add back moneybag icon)
 
 ---
 
