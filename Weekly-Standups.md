@@ -9,7 +9,6 @@
 ## Goals
 * Contribute to Jankalites story with work in progress content (1/week)
 * BaaS improve security of accessing backend
-* BaaS have daily trigger include 6 stocks total
 * Chart improvements (style and function) 
 * Marketing
   * 2 short form videos produced from **this standup**
@@ -18,16 +17,17 @@
 ## Attendance
 | Eric | Jaakko | Alex | Ferdous |
 | ---- | ------ | ---- | ------- |
-|  ✅  |  ✅   |  ✅⭐  |   ✅  |
+|  ✅  |  ✅   |  ✅  |   ✅  |
 
 ## Status
 
 ### Eric Status
 * Adding more stocks to the database (QQQ) 
   * TSLA, NVDA, AAPL, MSFT, PANW
-* Security is important but not something to prioritize 
+* Made `getTodatsPrice` more work as it sown trigger
 
 ### Jaakko Status
+* **File an issue for the bug when querying the API and getting a shorter size of data than expected**
 * Added working working Ferdous chart component with our data from Appwrite database
 * PR for Docker branch 
   * Published image to Docker Hub
