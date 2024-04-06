@@ -19,23 +19,28 @@
 ## Attendance
 | Eric | Jaakko | Alex | Ferdous |
 | ---- | ------ | ---- | ------- |
-|  ✅  |  ✅   |  ✅  |   ✅  |
+|  ✅⭐  |  ✅✨  |  ✅  |   ✅  |
 
 ## Status
 
 ### Eric Status
+* Posted on story
 * Adding more stocks to the database (QQQ) 
   * TSLA, NVDA, AAPL, MSFT, PANW
-* Made `getTodatsPrice` more work as it sown trigger
+* Made `getTodaysPrice` more work as its own trigger
 
 ### Jaakko Status
 * **File an issue for the bug when querying the API and getting a shorter size of data than expected**
-* Added working working Ferdous chart component with our data from Appwrite database
-* PR for Docker branch 
-  * Published image to Docker Hub
+* PR for adding charts for 6 stocks (gotta merge)
+* ^ add drop down of time series
+* ^ merge Ferdous PR of chart styling into branch
 
 ### Alex Status
-* Created first short-form reel
+* Made 1 video:
+  * want more videos for b-roll
+  * Jaakko and Ferdous shoot videos together
+  * Eric take videos of work building
+* Created second short-form reel
 * Will learn capcut
 * All post on story
 
