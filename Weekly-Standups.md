@@ -46,7 +46,7 @@
 
 ### Ferdous Status
 * Styling chart (work in progress)
-* Merged the title PR (must now add back moneybag icon)
+* Merge PR of chart style
 
 ---
 
