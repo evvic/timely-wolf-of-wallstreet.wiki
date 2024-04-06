@@ -7,11 +7,12 @@
 # 06/06/2024
 
 ## Goals
-* Contribute to Jankalites story with work in progress content (1/week)
-* BaaS improve security of accessing backend
 * Chart improvements (style and function) 
+* Initialize extension part of project
 * Marketing
+  * Contribute to Jankalites story with work in progress content (1/week)
   * 2 short form videos produced from **this standup**
+* BaaS improve security of accessing backend
 
 
 ## Attendance
