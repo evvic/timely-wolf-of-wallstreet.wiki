@@ -13,6 +13,7 @@
   * Contribute to Jankalites story with work in progress content (1/week)
   * 2 short form videos produced from **this standup**
 * BaaS improve security of accessing backend
+* Pump out frontend
 
 
 ## Attendance
