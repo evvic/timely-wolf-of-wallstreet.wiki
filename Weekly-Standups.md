@@ -3,6 +3,55 @@
 * Have extension in Chrome webstore
 * Get Jankalites IG to 200 followers
 
+# 06/13/2024
+
+## Goals
+* Backend get data from politicians trades
+* Chart improvements (style and function) 
+* Initialize extension part of project
+* Marketing
+  * Contribute to Jankalites story with work in progress content (1/week)
+  * 2 short form videos produced from **this standup**
+* BaaS improve security of accessing backend
+* Pump out frontend
+* Work together to create solid plan for frontend
+
+
+## Attendance
+| Eric | Jaakko | Alex | Ferdous |
+| ---- | ------ | ---- | ------- |
+|  ✅  |  ✅  |  ✅  | ❌(10 mins late)✅ |
+
+## Status
+
+### Eric Status
+* forgot to post on story
+* Created extension
+  * 24 hour trigger is working
+* Created a chrome web developer account
+  * Submitted the extension 
+
+### Jaakko Status
+* Jankalites IG follower count increased by 3
+* PR for adding charts for 6 stocks (gotta merge)
+* ^ added drop down of time series
+* ^ merged Ferdous PR of chart styling into branch
+
+### Alex Status
+* Made a reel
+  * Want to diversify
+* Combined total of over 300 views
+* Created second short-form reel
+* Brain-storming new video format
+* Studying Svelte 
+* Design for Jaakko frontend
+
+### Ferdous Status
+* Styling chart (work in progress)
+* Approved PRs
+
+---
+
 ***
 # 06/06/2024
 
