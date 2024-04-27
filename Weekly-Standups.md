@@ -26,12 +26,13 @@
 * Working on adding a chart and some basic elements to the extension
 
 ### Jaakko Status
-
+* 3 day bender
 
 ### Alex Status
 
 
 ### Ferdous Status
+* Did nothing
 
 
 ---
@@ -45,7 +46,7 @@
 ## Attendance
 | Eric | Jaakko | Alex | Ferdous |
 | ---- | ------ | ---- | ------- |
-|  ❌✈️  |  ✅  |  ✅  | ❌ |
+|  ❌✈️ |  ✅  |  ✅  | ❌ |
 
 ## Status
 
