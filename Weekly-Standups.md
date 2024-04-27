@@ -7,12 +7,15 @@
 # 06/20/2024
 
 ## Goals
-
+* Finish the frontend
+* Create a reel
+* Finish the extension MVP
+  * Publish the extension!
 
 ## Attendance
 | Eric | Jaakko | Alex | Ferdous |
 | ---- | ------ | ---- | ------- |
-|  ✅  |  ✅  |  ✅  | ❌(10 mins late)✅ |
+|  ✅  |  ✅  |  ✅  | ✅ |
 
 ## Status
 
