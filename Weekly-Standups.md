@@ -15,7 +15,7 @@
 ## Attendance
 | Eric | Jaakko | Alex | Ferdous |
 | ---- | ------ | ---- | ------- |
-|  ✅  |  ❌  |  ✅  | ✅ |
+|  ✅  |  ❌(45 minutes late ✅)  |  ✅  | ✅ |
 
 ## Status
 
@@ -26,10 +26,12 @@
 * Working on adding a chart and some basic elements to the extension
 
 ### Jaakko Status
-* 3 day bender
+* 3 day bender ✅
+* PR for frontend overhaul
 
 ### Alex Status
-
+* No reels excuse for leaving Samoa
+* Did nothing
 
 ### Ferdous Status
 * Did nothing
