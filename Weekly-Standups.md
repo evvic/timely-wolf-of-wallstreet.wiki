@@ -3,6 +3,63 @@
 * Have extension in Chrome webstore
 * Get Jankalites IG to 200 followers
 
+
+# 06/20/2024
+
+## Goals
+
+
+## Attendance
+| Eric | Jaakko | Alex | Ferdous |
+| ---- | ------ | ---- | ------- |
+|  ✅  |  ✅  |  ✅  | ❌(10 mins late)✅ |
+
+## Status
+
+### Eric Status
+* Init extension
+  * 24 hour trigger is working!
+* Created chrome developer account (**$5 investment**)
+* Working on adding a chart and some basic elements to the extension
+
+### Jaakko Status
+
+
+### Alex Status
+
+
+### Ferdous Status
+
+
+---
+
+
+# 06/20/2024
+
+## Goals
+
+
+## Attendance
+| Eric | Jaakko | Alex | Ferdous |
+| ---- | ------ | ---- | ------- |
+|  ❌✈️  |  ✅  |  ✅  | ❌ |
+
+## Status
+
+### Eric Status
+* MIA (business trip)
+
+### Jaakko Status
+
+
+### Alex Status
+
+
+### Ferdous Status
+
+
+---
+
 # 06/13/2024
 
 ## Goals
