@@ -4,6 +4,40 @@
 * Get Jankalites IG to 200 followers
 
 
+# 05/04/2024
+
+## Goals
+* Finish the frontend
+* Create a reel
+* Finish the extension MVP
+  * Publish the extension!
+
+## Attendance
+| Eric | Jaakko | Alex | Ferdous |
+| ---- | ------ | ---- | ------- |
+|  ✅  |  ✅  |  ❌  | ✅ |
+
+## Status
+
+### Eric Status
+* Init extension
+  * 24 hour trigger is working!
+* Created chrome developer account (**$5 investment**)
+* Working on adding a chart and some basic elements to the extension
+
+### Jaakko Status
+* 3 day bender ✅
+* PR for frontend overhaul
+
+### Alex Status
+* No reels excuse for leaving Samoa
+* Did nothing
+
+### Ferdous Status
+* Did nothing
+
+---
+
 # 06/20/2024
 
 ## Goals
