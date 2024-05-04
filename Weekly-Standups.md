@@ -5,35 +5,44 @@
 
 
 # 05/04/2024
+![image](https://github.com/evvic/timely-wolf-of-wallstreet/assets/56092687/1d75b992-1a72-4688-adbe-a90524875b44)
 
 ## Goals
-* Finish the frontend
+* Finish the frontend styling
+  * Add [shadcn](https://www.shadcn-svelte.com/docs/components/card) UI components
+  * Reuse extension code as well
+  * Connect API for getting politicians trading data
+* Finish the extension
+  * Error state handling
+  * Extension Icon
+  * Resubmit to chrome store
+* AppWrite BaaS politician parsing trade data 
 * Create a reel
-* Finish the extension MVP
-  * Publish the extension!
+* End relationship
 
 ## Attendance
 | Eric | Jaakko | Alex | Ferdous |
 | ---- | ------ | ---- | ------- |
-|  ✅  |  ✅  |  ❌  | ✅ |
+|  ✅  |  ✅  |  ❌  |   ✅ |
 
 ## Status
 
 ### Eric Status
-* Init extension
-  * 24 hour trigger is working!
-* Created chrome developer account (**$5 investment**)
-* Working on adding a chart and some basic elements to the extension
+* Recreated extension to have a popup window using Svelte
+* Almost done!!
 
 ### Jaakko Status
-* 3 day bender ✅
-* PR for frontend overhaul
+* 5 day bender ✅
+* PR for banner/headline (replaced the table)
+* Changed time window
+* Added a loading state waiting for graphs to populate on page
 
 ### Alex Status
-* No reels excuse for leaving Samoa
+* No reels excuse for arriving to Australia
 * Did nothing
 
 ### Ferdous Status
+* Trying to understand how to work on chart styling
 * Did nothing
 
 ---
