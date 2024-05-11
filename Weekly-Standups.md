@@ -3,6 +3,39 @@
 * Have extension in Chrome webstore ✅
 * Get Jankalites IG to 200 followers
 
+# 05/04/2024
+
+## Goals
+* Finish the frontend styling
+  * Add [shadcn](https://www.shadcn-svelte.com/docs/components/card) UI components
+  * Reuse extension code as well
+  * Connect API for getting politicians trading data
+* AppWrite BaaS politician parsing trade data 
+* Create a reel
+* End relationship
+
+## Attendance
+| Eric | Jaakko | Alex | Ferdous |
+| ---- | ------ | ---- | ------- |
+|  ✅  |  ❌  |  ❌  |   ❌ |
+
+## Status
+
+### Eric Status
+* Completed Extension MVP!
+* Approved and available on the [chrome web store](https://chromewebstore.google.com/detail/fbhnpjppmjflndaommmpfccajocljphc?hl=en&authuser=0)
+
+### Jaakko Status
+* Helsinki with parents
+
+### Alex Status
+* No reels excuse for being lazy
+* Did nothing
+
+### Ferdous Status
+* Did nothing
+
+---
 
 # 05/04/2024
 ![image](https://github.com/evvic/timely-wolf-of-wallstreet/assets/56092687/1d75b992-1a72-4688-adbe-a90524875b44)
