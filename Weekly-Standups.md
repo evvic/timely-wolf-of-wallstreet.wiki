@@ -1,6 +1,6 @@
 # Epic Goals by April 27th
 
-* Have extension in Chrome webstore
+* Have extension in Chrome webstore ✅
 * Get Jankalites IG to 200 followers
 
 
