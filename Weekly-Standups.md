@@ -12,7 +12,6 @@
   * Connect API for getting politicians trading data
 * AppWrite BaaS politician parsing trade data 
 * Create a reel
-* End relationship
 
 ## Attendance
 | Eric | Jaakko | Alex | Ferdous |
@@ -22,18 +21,19 @@
 ## Status
 
 ### Eric Status
-* Completed Extension MVP!
-* Approved and available on the [chrome web store](https://chromewebstore.google.com/detail/fbhnpjppmjflndaommmpfccajocljphc?hl=en&authuser=0)
+* Taking a sabbatical
 
 ### Jaakko Status
-* Helsinki with parents
+* Added Chadcn UI library to frontend
+  * Replaced the origin UI components with chadcn components
+* Submitted PR
 
 ### Alex Status
-* No reels excuse for being lazy
 * Did nothing
 
 ### Ferdous Status
 * Did nothing
+* Approved my PR
 
 ---
 
