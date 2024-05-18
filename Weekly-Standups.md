@@ -6,11 +6,10 @@
 # 05/18/2024
 
 ## Goals
-* Finish the frontend styling
-  * Add [shadcn](https://www.shadcn-svelte.com/docs/components/card) UI components
-  * Reuse extension code as well
-  * Connect API for getting politicians trading data
+* Add navbar (Janka Finance logo w/ name)
+* Chadcn UI theme color
 * AppWrite BaaS politician parsing trade data 
+* Mess with chart formatting
 * Create a reel
 
 ## Attendance
